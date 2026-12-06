@@ -1,0 +1,14 @@
+{
+  "tipo": "carrusel",
+  "caption": "Cada botella que sobra en enero es plata quieta. Y cada una que falta el 31 es una venta perdida. El pedido de temporada se calcula en tres pasos:\n\n1. Su venta diaria: botellas vendidas en noviembre ÷ 30, por referencia.\n2. El factor de temporada: diciembre del año pasado ÷ noviembre del año pasado, con sus propias ventas.\n3. Los días a cubrir: hasta su próximo pedido, más los días de seguridad.\n\nPedido = venta diaria × factor × días a cubrir − inventario.\nEjemplo con números redondos: 2 al día × 1,5 × 12 días = 36; si tiene 14, pide 22.\n\nGuárdelo para su próximo pedido. Si quiere armarlo con nosotros, pedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nEl exceso de alcohol es perjudicial para la salud. Prohíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #bartendercolombia",
+  "archivos": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg"
+  ],
+  "tema": "pedido-temporada",
+  "publicar_en": "2026-12-08T11:30:00-05:00"
+}
