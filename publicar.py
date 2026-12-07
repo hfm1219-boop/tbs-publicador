@@ -7,12 +7,15 @@ Solo usa la biblioteca estándar de Python.
 
 post.json:
 {
-  "tipo": "reel" | "imagen" | "carrusel",
+  "tipo": "reel" | "imagen" | "carrusel" | "historia",
   "caption": "texto...",
   "archivos": ["video.mp4"]            # o ["1.jpg","2.jpg",...] para carrusel
   "publicar_en": "2026-12-06T18:30:00-05:00",   # opcional; sin esto sale ya
   "portada_ms": 1500                    # opcional, solo reels: milisegundo de la portada
 }
+"tipo": "historia" publica una historia de imagen (1080x1920, JPEG, un solo archivo, sin caption ni stickers),
+igual que ed-publicador. Las leyendas legales van dentro de la imagen; post.json debe traer
+"leyendas_en_imagen": true para confirmarlo, porque una historia no tiene caption que revisar.
 Al publicar escribe cola/<pieza>/publicado.json y borra los archivos de medios.
 """
 import datetime as dt
@@ -88,9 +91,11 @@ def contenedor_reel(video, caption, portada_ms=None):
     return cid
 
 
-def contenedor_imagen(img, caption=None, en_carrusel=False):
+def contenedor_imagen(img, caption=None, en_carrusel=False, historia=False):
     datos = {"image_url": url_publica(img)}
-    if en_carrusel:
+    if historia:
+        datos["media_type"] = "STORIES"
+    elif en_carrusel:
         datos["is_carousel_item"] = "true"
     else:
         datos["caption"] = caption
@@ -100,14 +105,22 @@ def contenedor_imagen(img, caption=None, en_carrusel=False):
 def publicar(pieza):
     post = json.loads((pieza / "post.json").read_text(encoding="utf-8"))
     tipo, caption = post["tipo"], post.get("caption", "")
-    faltan = [l for l in LEYENDAS if l.lower() not in caption.lower()]
-    if faltan and not post.get("sin_alcohol"):
-        raise RuntimeError(f"Al caption le faltan las leyendas legales: {faltan}")
+    if tipo == "historia":
+        if not post.get("leyendas_en_imagen") and not post.get("sin_alcohol"):
+            raise RuntimeError('Historia sin "leyendas_en_imagen": true; confirme que la imagen lleva las leyendas legales')
+        if len(post["archivos"]) != 1:
+            raise RuntimeError("Una historia lleva un solo archivo")
+    else:
+        faltan = [l for l in LEYENDAS if l.lower() not in caption.lower()]
+        if faltan and not post.get("sin_alcohol"):
+            raise RuntimeError(f"Al caption le faltan las leyendas legales: {faltan}")
     archivos = [pieza / a for a in post["archivos"]]
     for a in archivos:
         if not a.exists():
             raise RuntimeError(f"Falta el archivo {a.name}")
-    if tipo == "reel":
+    if tipo == "historia":
+        cid = contenedor_imagen(archivos[0], historia=True)
+    elif tipo == "reel":
         cid = contenedor_reel(archivos[0], caption, post.get("portada_ms"))
     elif tipo == "imagen":
         cid = contenedor_imagen(archivos[0], caption)
