@@ -1,15 +1,26 @@
 {
-  "actualizado": "2026-12-08T11:15:35+00:00",
+  "actualizado": "2026-12-08T22:26:09+00:00",
   "perfil": {
     "id": "17841480626148234",
     "biography": "Abastecimiento inteligente para negocios que venden licores en Cartagena. Precios B2B, crédito y entregas.\nPedidos WhatsApp 320 542 4180 · +18",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 5,
+    "media_count": 6,
     "name": "TBS | Licores para HORECA",
     "username": "tbsdestilados"
   },
   "publicaciones": [
+    {
+      "id": "17973166803227454",
+      "caption": "Cada botella que sobra en enero es plata quieta. Y cada una que falta el 31 es una venta perdida. El pedido de temporada se calcula en tres pasos:\n\n1. Su venta diaria: botellas vendidas en noviembre ÷ 30, por referencia.\n2. El factor de temporada: diciembre del año pasado ÷ noviembre del año pasado, con sus propias ventas.\n3. Los días a cubrir: hasta su próximo pedido, más los días de seguridad.\n\nPedido = venta diaria × factor × días a cubrir − inventario.\nEjemplo con números redondos: 2 al día × 1,5 × 12 días = 36; si tiene 14, pide 22.\n\nGuárdelo para su próximo pedido. Si quiere armarlo con nosotros, pedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nEl exceso de alcohol es perjudicial para la salud. Prohíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #bartendercolombia",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtEqT3FU6-/",
+      "timestamp": "2026-12-08T22:26:05+0000",
+      "metricas": null
+    },
     {
       "id": "18031389098920876",
       "caption": "El 1 de diciembre se incautaron 1.100 botellas de licor adulterado y de contrabando en el mercado de Bazurto. En temporada sube la demanda y con ella las compras de afán. Antes de recibir una caja, revise tres cosas:\n\n1. La estampilla: pegada al cuello, en buen estado, con el producto, los mililitros, el grado y el departamento donde se vende (en Cartagena, Bolívar).\n2. Que todo coincida: etiqueta, tapa y estampilla deben corresponder al mismo producto. Si la estampilla trae QR, escanéelo.\n3. Registro sanitario Invima vigente y lote legible, sin tachones ni reimpresiones.\n\nSi algo no coincide, no la reciba. Compre con factura y a un proveedor formal.\n\nPedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nFuentes: Caracol Radio y El Heraldo (1 dic 2026); recomendaciones de la Alcaldía de Bogotá; Portafolio; El Tiempo.\nAviso: TBS Destilados es proveedor de licores en Cartagena.\n\nEl exceso de alcohol es perjudicial para la salud. Prohíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #licorlegal",
@@ -18,8 +29,7 @@
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dgjz7wmANfb/",
-      "timestamp": "2026-12-05T08:06:35+0000",
-      "metricas": null
+      "timestamp": "2026-12-05T08:06:35+0000"
     },
     {
       "id": "18121120211036656",
@@ -63,6 +73,6 @@
     }
   ],
   "errores": [
-    "métricas de https://www.instagram.com/p/Dgjz7wmANfb/: GET 18031389098920876/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKBCN7ShlJb01UhyGaeEmOn\"}}"
+    "métricas de https://www.instagram.com/p/DgtEqT3FU6-/: GET 17973166803227454/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"An-UIqItt03v9JncUdidcug\"}}"
   ]
 }
