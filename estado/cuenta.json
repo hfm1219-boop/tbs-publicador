@@ -1,15 +1,26 @@
 {
-  "actualizado": "2026-12-10T10:02:33+00:00",
+  "actualizado": "2026-12-11T03:18:11+00:00",
   "perfil": {
     "id": "17841480626148234",
     "biography": "Abastecimiento inteligente para negocios que venden licores en Cartagena. Precios B2B, crédito y entregas.\nPedidos WhatsApp 320 542 4180 · +18",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 7,
+    "media_count": 8,
     "name": "TBS | Licores para HORECA",
     "username": "tbsdestilados"
   },
   "publicaciones": [
+    {
+      "id": "17933399043441815",
+      "caption": "¿Y después de que usted pide? Así sale un pedido de TBS Destilados:\n\n1. Pide por WhatsApp o en tbsdestilados.com.\n2. Confirmamos referencias, cantidades y la hora de entrega.\n3. En bodega alistamos su pedido, caja por caja.\n4. Revisamos factura, estampillas y sellos antes de cargar.\n5. Sale en ruta a cualquier punto de Cartagena.\n6. Llega a su negocio con su factura.\n\nGuárdelo. Pedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nEl exceso de alcohol es perjudicial para la salud. Prohíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #bartendercolombia",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgyvn1uihMf/",
+      "timestamp": "2026-12-11T03:17:55+0000",
+      "metricas": null
+    },
     {
       "id": "18118878665605777",
       "caption": "Cartagena quiere que los cruceros arranquen aquí, no solo que hagan escala.\n\nLa meta anunciada es pasar de 1.300 a 3.500 pasajeros embarcados. Para eso se invertirían cerca de $60.000 millones en cinco años en ampliar la terminal de cruceros: más espacio de embarque, una sala de desembarque y más zonas de espera y de equipaje.\n\nEs un anuncio, no una obra en marcha. No hay fechas de obra publicadas ni cifras de demanda.\n\nPara hoteles, restaurantes y bares, lo que cambia es el tipo de pasajero. El de escala pasa unas horas. El que empieza o termina su viaje en Cartagena tiene que llegar a la ciudad y puede quedarse una noche antes o después.\n\nLo prudente hoy es no inflar el inventario por un anuncio y ajustar los pedidos a las reservas reales.\n\nPedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nFuentes: Alcaldía de Cartagena (4 dic 2026); Portafolio (30 nov 2026).\n\nEl exceso de alcohol es perjudicial para la salud.\nProhíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #cruceros",
@@ -18,8 +29,7 @@
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgvluSwFznj/",
-      "timestamp": "2026-12-09T21:53:27+0000",
-      "metricas": null
+      "timestamp": "2026-12-09T21:53:27+0000"
     },
     {
       "id": "17973166803227454",
@@ -83,6 +93,6 @@
     }
   ],
   "errores": [
-    "métricas de https://www.instagram.com/p/DgvluSwFznj/: GET 18118878665605777/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APL4O80vufrKqlDcAIWn-GW\"}}"
+    "métricas de https://www.instagram.com/reel/Dgyvn1uihMf/: GET 17933399043441815/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AB0fSYSixiVbfjkhTfxxBkB\"}}"
   ]
 }
