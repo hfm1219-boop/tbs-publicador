@@ -1,15 +1,26 @@
 {
-  "actualizado": "2026-12-15T00:14:02+00:00",
+  "actualizado": "2026-12-15T19:33:48+00:00",
   "perfil": {
     "id": "17841480626148234",
     "biography": "Abastecimiento inteligente para negocios que venden licores en Cartagena. Precios B2B, crédito y entregas.\nPedidos WhatsApp 320 542 4180 · +18",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 9,
+    "media_count": 10,
     "name": "TBS | Licores para HORECA",
     "username": "tbsdestilados"
   },
   "publicaciones": [
+    {
+      "id": "18084280760737423",
+      "caption": "¿70 cl o 750 ml? Dos botellas al mismo precio no le rinden lo mismo a su barra.\n\n70 cl y 700 ml son lo mismo. Frente a una botella de 750 ml le faltan 50 ml: más de un trago de 45 ml.\n\nLa cuenta que sirve para comparar es el precio dividido por los mililitros. Ejemplo con números redondos (no son precios de TBS):\n\n· 750 ml a $100.000: $133 por ml, 16 tragos de 45 ml.\n· 700 ml a $100.000: $143 por ml, 15 tragos de 45 ml.\n\nAl mismo precio, la de 700 ml sale 7 % más cara. Para rendir igual, debería costar $93.333. Haga la cuenta antes de cambiar de referencia o de proveedor.\n\nGuárdelo para su próximo pedido.\n\nPedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nEl exceso de alcohol es perjudicial para la salud.\nProhíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #costeo",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dg-ygBpCTlL/",
+      "timestamp": "2026-12-15T19:33:44+0000",
+      "metricas": null
+    },
     {
       "id": "17873176044663283",
       "caption": "El problema no es el precio de la botella. Es cuántos tragos le saca.\n\nLa cuenta que define su costo es simple: precio de la botella dividido por los tragos que le salen.\n\nEjemplo con números redondos (no son precios de TBS): una botella de 750 ml a $100.000, con medida de 45 ml, da 16 tragos. Eso es $6.250 de licor por trago. Súmele tónica, hielo, limón y garnish, y tiene el costo real del gin tonic.\n\nLo que más se escapa es la medida. Si en la barra se sirven 60 ml a ojo, la misma botella da 12 tragos: el licor de cada trago cuesta un tercio más. Un medidor se paga solo.\n\nGuárdelo y hágale la cuenta a cada coctel de su carta.\n\nPedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nEl exceso de alcohol es perjudicial para la salud.\nProhíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #costeo",
@@ -18,8 +29,7 @@
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dg3w9gpGook/",
-      "timestamp": "2026-12-13T02:05:36+0000",
-      "metricas": null
+      "timestamp": "2026-12-13T02:05:36+0000"
     },
     {
       "id": "17933399043441815",
@@ -103,6 +113,6 @@
     }
   ],
   "errores": [
-    "métricas de https://www.instagram.com/p/Dg3w9gpGook/: GET 17873176044663283/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsCLRc6C94L_W-_v1I8av7X\"}}"
+    "métricas de https://www.instagram.com/p/Dg-ygBpCTlL/: GET 18084280760737423/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5qGybjXyvl-5kOOdvoueew\"}}"
   ]
 }
