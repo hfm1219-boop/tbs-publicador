@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T07:15:05+00:00",
+  "actualizado": "2026-12-20T13:20:10+00:00",
   "perfil": {
     "id": "17841480626148234",
     "biography": "Abastecimiento inteligente para negocios que venden licores en Cartagena. Precios B2B, crédito y entregas.\nPedidos WhatsApp 320 542 4180 · +18",
@@ -133,6 +133,6 @@
     }
   ],
   "errores": [
-    "métricas de https://www.instagram.com/p/DhGZmFhjkFY/: GET 18160251385533966/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_JgTq9A2Lc2D9zvdNXMjMw\"}}"
+    "métricas de https://www.instagram.com/p/DhGZmFhjkFY/: GET 18160251385533966/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQLOLgw83r7qckYEv2foZ9Q\"}}"
   ]
 }
