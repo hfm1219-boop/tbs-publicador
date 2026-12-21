@@ -1,15 +1,26 @@
 {
-  "actualizado": "2026-12-21T10:59:43+00:00",
+  "actualizado": "2026-12-21T20:05:26+00:00",
   "perfil": {
     "id": "17841480626148234",
     "biography": "Abastecimiento inteligente para negocios que venden licores en Cartagena. Precios B2B, crédito y entregas.\nPedidos WhatsApp 320 542 4180 · +18",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 12,
+    "media_count": 13,
     "name": "TBS | Licores para HORECA",
     "username": "tbsdestilados"
   },
   "publicaciones": [
+    {
+      "id": "18658538680035803",
+      "caption": "En temporada, su día y el nuestro van juntos.\n\nUsted cuenta lo que le falta y nos manda el pedido. Nosotros lo alistamos caja por caja y revisamos factura y estampillas. Sale en ruta por Cartagena, usted lo recibe, lo cuadra con la factura y abre con la barra completa.\n\nPida a tiempo: el pedido que llega antes del servicio es una noche sin carreras.\n\nPedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nEl exceso de alcohol es perjudicial para la salud.\nProhíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #temporada",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhOS1VAoxh2/",
+      "timestamp": "2026-12-21T20:05:03+0000",
+      "metricas": null
+    },
     {
       "id": "18160251385533966",
       "caption": "Lo que su barra revisa antes del 24, para no enterarse el 31 a las 10 p. m.\n\n1. Hielo: calcúlelo por servicio y confirme la entrega de las dos fechas.\n2. Mezcladores y garnish: tónica, soda y limón son baratos y son lo primero que se olvida.\n3. Lo que más rota en fecha: gin, espumante y licor de cierre. Compare su inventario de hoy con lo que movió la temporada pasada.\n4. Plan B: hasta qué hora le reciben pedidos y por qué canal.\n\nGuárdelo y compártalo con su jefe de barra.\n\nPedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nEl exceso de alcohol es perjudicial para la salud.\nProhíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #temporada",
@@ -18,8 +29,7 @@
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DhGZmFhjkFY/",
-      "timestamp": "2026-12-18T18:29:51+0000",
-      "metricas": null
+      "timestamp": "2026-12-18T18:29:51+0000"
     },
     {
       "id": "17932731396432687",
@@ -133,6 +143,6 @@
     }
   ],
   "errores": [
-    "métricas de https://www.instagram.com/p/DhGZmFhjkFY/: GET 18160251385533966/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUQP7FGf7_zM6-Jc0nNExav\"}}"
+    "métricas de https://www.instagram.com/reel/DhOS1VAoxh2/: GET 18658538680035803/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3A89DLiSZEG-kzOHDxMaUq\"}}"
   ]
 }
