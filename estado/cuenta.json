@@ -1,15 +1,26 @@
 {
-  "actualizado": "2026-12-23T15:14:21+00:00",
+  "actualizado": "2026-12-23T20:43:22+00:00",
   "perfil": {
     "id": "17841480626148234",
     "biography": "Abastecimiento inteligente para negocios que venden licores en Cartagena. Precios B2B, crédito y entregas.\nPedidos WhatsApp 320 542 4180 · +18",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 13,
+    "media_count": 14,
     "name": "TBS | Licores para HORECA",
     "username": "tbsdestilados"
   },
   "publicaciones": [
+    {
+      "id": "17924279511533428",
+      "caption": "¿Cuántas botellas se le fueron este mes sin facturar?\n\nLa merma no aparece en el reporte de ventas: aparece cuando el inventario no cuadra. En temporada, con la barra llena, es cuando más se escapa. Cuatro controles para cerrar el año:\n\n1. Cuente las botellas abiertas al cierre de cada turno.\n2. Medidor en cada estación: lo servido a ojo no queda en ningún registro.\n3. Cortesías, devoluciones y pruebas en una hoja aparte.\n4. Cada rotura con fecha y turno.\n\nGuárdelo y compártalo con su jefe de barra.\n\nPedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nEl exceso de alcohol es perjudicial para la salud.\nProhíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #inventario",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DhTg0I-n-1n/",
+      "timestamp": "2026-12-23T20:43:16+0000",
+      "metricas": null
+    },
     {
       "id": "18658538680035803",
       "caption": "En temporada, su día y el nuestro van juntos.\n\nUsted cuenta lo que le falta y nos manda el pedido. Nosotros lo alistamos caja por caja y revisamos factura y estampillas. Sale en ruta por Cartagena, usted lo recibe, lo cuadra con la factura y abre con la barra completa.\n\nPida a tiempo: el pedido que llega antes del servicio es una noche sin carreras.\n\nPedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nEl exceso de alcohol es perjudicial para la salud.\nProhíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #temporada",
@@ -18,8 +29,7 @@
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhOS1VAoxh2/",
-      "timestamp": "2026-12-21T20:05:03+0000",
-      "metricas": null
+      "timestamp": "2026-12-21T20:05:03+0000"
     },
     {
       "id": "18160251385533966",
@@ -143,6 +153,6 @@
     }
   ],
   "errores": [
-    "métricas de https://www.instagram.com/reel/DhOS1VAoxh2/: GET 18658538680035803/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmqXF35eE36SR-qH32muhq9\"}}"
+    "métricas de https://www.instagram.com/p/DhTg0I-n-1n/: GET 17924279511533428/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AY1gI5jgJVtqUpymu8PGaSw\"}}"
   ]
 }
