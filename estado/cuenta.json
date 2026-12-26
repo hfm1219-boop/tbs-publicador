@@ -1,15 +1,26 @@
 {
-  "actualizado": "2026-12-26T16:02:09+00:00",
+  "actualizado": "2026-12-26T20:04:49+00:00",
   "perfil": {
     "id": "17841480626148234",
     "biography": "Abastecimiento inteligente para negocios que venden licores en Cartagena. Precios B2B, crédito y entregas.\nPedidos WhatsApp 320 542 4180 · +18",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 15,
+    "media_count": 16,
     "name": "TBS | Licores para HORECA",
     "username": "tbsdestilados"
   },
   "publicaciones": [
+    {
+      "id": "18366470737221018",
+      "caption": "El espumante del 31 se cuida antes de abrir.\n\nAdentro de una botella de Champagne hay unos 6 bar de presión a 20 °C (Comité Champagne). Por eso el frío y el descorche importan.\n\n1. El frío: balde con hielo y agua, no congelador. Una botella olvidada en el congelador puede romperse.\n2. El descorche: sostenga el corcho, gire la botella y nunca apunte a nadie.\n3. El servicio: copa inclinada y en dos tiempos, para que no se rebose.\n4. La botella abierta: tapón de espumante, nevera y, mejor, venderla esa misma noche.\n\nÚltimo pedido del año: miércoles 30 de diciembre, 4:00 p. m.\n\nPedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nEl exceso de alcohol es perjudicial para la salud.\nProhíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #espumante",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DhbKwvvAb_6/",
+      "timestamp": "2026-12-26T20:04:28+0000",
+      "metricas": null
+    },
     {
       "id": "17932171140441363",
       "caption": "Gracias a los bares, restaurantes, hoteles y licoreras de Cartagena que no se quedaron sin trago este año.\n\nFeliz Navidad, de parte de todo el equipo de TBS Destilados.\n\nPedidos por WhatsApp al 320 542 4180 o en tbsdestilados.com. Toda Cartagena.\n\nEl exceso de alcohol es perjudicial para la salud.\nProhíbase el expendio de bebidas embriagantes a menores de edad.\n\n#cartagena #horeca #navidad",
@@ -18,8 +29,7 @@
       "media_product_type": "FEED",
       "media_type": "IMAGE",
       "permalink": "https://www.instagram.com/p/DhWBo1LIJHf/",
-      "timestamp": "2026-12-24T20:08:23+0000",
-      "metricas": null
+      "timestamp": "2026-12-24T20:08:23+0000"
     },
     {
       "id": "17924279511533428",
@@ -163,6 +173,6 @@
     }
   ],
   "errores": [
-    "métricas de https://www.instagram.com/p/DhWBo1LIJHf/: GET 17932171140441363/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3cJXT6APOCseaAkdViqHtR\"}}"
+    "métricas de https://www.instagram.com/p/DhbKwvvAb_6/: GET 18366470737221018/insights -> 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZcqGYYOGswZq6hAYpAq0HD\"}}"
   ]
 }
